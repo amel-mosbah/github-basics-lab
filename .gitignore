@@ -1,0 +1,19 @@
+# Virtual Environment
+lab_01/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
